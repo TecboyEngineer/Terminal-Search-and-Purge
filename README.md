@@ -1,5 +1,5 @@
 # Terminal Search and Purge
-Clone the repository, run the script install.sh
+Clone the repository, run the script install.sh, make sure to enter the directory install.sh is in first.
 
 ## Search
 Use the function search to find something 
