@@ -1,12 +1,13 @@
+# Terminal Search and Purge
 Clone the repository, run the script install.sh
 
-#Search
+## Search
 Use the function search to find something 
 Example:
 search math
 This will show any file with the name math in it on your computer
 
-#Purge
+## Purge
 Use the function purge to remove something
 Example:
 purge math
